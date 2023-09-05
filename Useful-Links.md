@@ -1,3 +1,6 @@
+# Fall Planning
+* https://docs.google.com/spreadsheets/d/1bqEXzIw5MM8VNNUNNreWlkGNl3KbDy-QlOtxFqOHyYc/edit#gid=0
+
 # Kubernetes
 * https://cottony-mustang-3d6.notion.site/K8S-55694a2c2846415c949f55f3b505118a
 
